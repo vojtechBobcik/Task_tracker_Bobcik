@@ -1,6 +1,6 @@
 import { Component, Input } from '@angular/core';
 import { TaskComponent } from './task/task.component';
-import { CreateTaskComponent } from './create-task/create-task.component'
+import { CreateTaskComponent } from './create-task/create-task.component';
 
 @Component({
   selector: 'app-tasks',
@@ -41,7 +41,7 @@ export class TasksComponent {
     return this.tasks.filter((task) => task.userId === this.selectedUserId);
   }
 
-  onCompleteTask(id:string) {
-    this.tasks = this.tasks.filter( (task) => task.id !== id)
+  onCompleteTask(id: string) {
+    this.tasks = this.tasks.filter((task) => task.id !== id);
   }
 }
